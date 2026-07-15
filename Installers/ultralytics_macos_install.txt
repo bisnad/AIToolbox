@@ -1,0 +1,48 @@
+# Manual Installation Instructions for ultralytics Conda Environment
+# MacOS GPU/CPU Version
+
+# Prerequisites
+# Install Anaconda (https://www.anaconda.com/download/success)
+# Clone or Download the AIToolbox Github Repository (https://github.com/bisnad/AIToolbox)
+
+# create conda environment
+conda create --name ultralytics python=3.10
+
+# activate conda environment
+conda activate ultralytics
+
+# add conda forge as additional default channel 
+conda config --add channels conda-forge
+
+# install conda packages
+conda install mamba -y
+mamba install pytorch torchvision opencv -y
+mamba install ultralytics -y
+mamba install scipy -y
+mamba install pandas -y
+mamba install matplotlib -y
+mamba install seaborn -y
+mamba install pillow -y 
+mamba install pyyaml -y
+mamba install pyqt -y
+mamba install pyqtgraph -y
+mamba install pyopengl -y
+mamba install tensorboardX -y
+mamba install tqdm -y
+mamba install easydict -y
+mamba install prettytable -y
+mamba install chumpy -y
+mamba install imageio-ffmpeg -y
+mamba install ipdb -y
+mamba install pytorch-metric-learning -y
+
+# install pip packages
+pip install smplx
+pip install roma  
+pip install python-osc
+pip install fbx-2020.3.7-cp310-cp310-macosx_10_15_universal2.whl
+
+# enable mps to cpu fallback
+conda env config vars set PYTORCH_ENABLE_MPS_FALLBACK=1
+conda deactivate
+conda activate ultralytics
