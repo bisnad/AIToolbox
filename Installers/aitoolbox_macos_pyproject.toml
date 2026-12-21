@@ -43,8 +43,6 @@ required-environments = [
 ]
 
 [tool.uv.sources]
-torch = { index = "pytorch-cu128" }
-torchaudio = { index = "pytorch-cu128" }
 fbx = [
     { path = "AIToolbox/Installers/fbx-2020.3.11-cp312-none-win_amd64.whl", marker = "sys_platform == 'win32' and platform_machine == 'AMD64'" },
     { path = "AIToolbox/Installers/fbx-2020.3.11-cp312-cp312-macosx_11_0_arm64.whl", marker = "sys_platform == 'darwin' and platform_machine == 'arm64'" },
