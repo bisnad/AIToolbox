@@ -1,0 +1,36 @@
+[project]
+name = "leap-motion-tracking"
+version = "0.1.0"
+description = "Ultraleap hand tracking with kinematics, OSC streaming and FBX export"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "leap==0.0.1",
+    "leapc-cffi==0.0.1",
+    "numpy",
+    "scipy",
+    "opencv-python",
+    "PyQt5",
+    "python-osc",
+    "fbx",
+]
+
+[tool.uv]
+environments = [
+    "sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "sys_platform == 'win32' and platform_machine == 'AMD64'",
+]
+required-environments = [
+    "sys_platform == 'darwin' and platform_machine == 'arm64'",
+    "sys_platform == 'win32' and platform_machine == 'AMD64'",
+]
+
+[tool.uv.sources]
+leap = { git = "https://github.com/ultraleap/leapc-python-bindings.git", subdirectory = "leapc-python-api" }
+leapc-cffi = { git = "https://github.com/ultraleap/leapc-python-bindings.git", subdirectory = "leapc-cffi" }
+fbx = [
+    { path = "../../../AIToolbox/Installers/fbx-2020.3.11-cp312-none-win_amd64.whl", marker = "sys_platform == 'win32' and platform_machine == 'AMD64'" },
+    { path = "../../../AIToolbox/Installers/fbx-2020.3.11-cp312-cp312-macosx_11_0_arm64.whl", marker = "sys_platform == 'darwin' and platform_machine == 'arm64'" },
+]
+
+[tool.uv.extra-build-dependencies]
+leapc-cffi = ["cffi", "setuptools"]

@@ -1,28 +1,20 @@
-# AI-Toolbox - Installers
+# AI Toolbox
 
-The AI-Toolbox consists of a variety of software tools that are written in different programming languages. Some of these tools can only be run within a specific runtime environments and/or when the correct dependencies are installed. This documentation describes the setup and installation procedures required to run the tools on Windows and MacOS operation systems. The documentation is divided into the following sections:
+## Installation Guides
 
-- [Graphics Drivers](README_graphics.md)
+---
 
-  This section describes the installation of the graphics drivers and programming libraries for NVidia GPUs. It only applies to Windows PCs that are equipped with an NVidia graphics card.
+## Contents
 
-- [C++ Compiler](README_cplusplus_compiler.md)
+The AI-Toolbox consists of a variety of software tools that are written in different programming languages. Some of these tools can only be run within a specific runtime environments and/or when the correct dependencies are installed. This documentation describes the setup and installation procedures required to run the tools on Windows and MacOS operation systems. 
 
-  This section describes the installation of a tool chain for compiling c++ programs on Windows and MacOS. This tool chain is required for installing some Python dependencies. 
+The installation guides are divided into two main sections. 
 
-- [Anaconda Environment](README_anaconda.md)
+- [Base Installation Guide](README_base_install.md)
 
-  This section describes the setup of a Anaconda environment for running most of the tools written that are written in the Python programming language. There exist a few tools that require a different anaconda environment. The installation of the environments for these tools are described together with these tools.
+  This guide describes the main procedure for downloading and setting up the AI-Toolbox on your computer. Most tools will be useable after conducting the base installation. This guide includes instructions for setting up Git and UV, downloading the AI-Toolbox repositories, and setting up the python environments.
 
-- [openFrameworks](README_openframeworks.md)
+- [Extras Installation Guides](README_extras_install.md)
 
-  Some tools require the C++ creative coding environment openFrameworks for compilation. This section describes the setup of openFrameworks and the additional addons that need to be downloaded. 
-
-- [ZED SDK](README_zed_sdk.md)
-
-  Some C++- and Python-based tools simplify the use of Stereolab's ZED cameras as low end motion capture system. These tools require the ZED SDK. This section describes how  to install this SDK.
-  
-- Supercollider
-
-  Some tools require the Supercollider sound programming environment. This section will describe the setup of Supercollider.
+  Several additional guides provide instructions for installing components that are only required for some of the tools provided by the AI-Toolbox. Currently, there are guides of updating graphics drivers on Windows, setting up integrated development environments, installing the openFrameworks creative coding environment, and installing the software development kit for Stereolabs ZED cameras.
 

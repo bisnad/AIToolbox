@@ -1,0 +1,30 @@
+[project]
+name = "zed-body-tracking"
+version = "0.1.0"
+description = "ZED camera body tracking with OpenGL/OpenCV viewers and OSC output"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "numpy",
+    "opencv-python",
+    "PyOpenGL",
+    "python-osc",
+    "pyzed",
+]
+
+# The ZED SDK needs NVIDIA CUDA, so only Windows x64 (and Linux x64) are targeted.
+[tool.uv]
+environments = [
+    "sys_platform == 'win32' and platform_machine == 'AMD64'",
+    "sys_platform == 'linux' and platform_machine == 'x86_64'",
+]
+required-environments = [
+    "sys_platform == 'win32' and platform_machine == 'AMD64'",
+]
+
+# pyzed is not on PyPI: use the wheel that get_python_api.py downloads for your
+# ZED SDK / Python version. Adjust the version in the file names (here 5.1).
+[tool.uv.sources]
+pyzed = [
+    { path = "../Data/Installers/pyzed-5.1-cp312-cp312-win_amd64.whl", marker = "sys_platform == 'win32' and platform_machine == 'AMD64'" },
+    { path = "../Data/Installers/pyzed-5.1-cp312-cp312-linux_x86_64.whl", marker = "sys_platform == 'linux' and platform_machine == 'x86_64'" },
+]
