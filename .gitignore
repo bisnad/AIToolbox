@@ -1,1 +1,17 @@
-/Data/Mocap
+# Apple Desktop Services Store
+.DS_Store
+
+# Compiled Python files (any folder)
+*.pyc
+
+# Backup files (any folder)
+*.bak
+
+# Python bytecode cache folders (any folder)
+__pycache__/
+
+# Spyder project folders (any folder)
+.spyproject/
+
+# Virtual environments (any folder)
+.venv/
