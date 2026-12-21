@@ -33,11 +33,11 @@ echo
 
 # Each entry: "source_file|target_folder|target_filename"
 FILES=(
-    "premiere_macos_pyproject.toml|..|pyproject.toml"
-    "mediapipe_macos_pyproject.toml|../MotionAnalysis/MotionTracking/Mediapipe|pyproject.toml"
-    "yolo_macos_pyproject.toml|../MotionAnalysis/MotionTracking/Yolo|pyproject.toml"
-    "leap_pyproject.toml|../MotionAnalysis/MotionTracking/LeapMotion|pyproject.toml"
-    "qtm_pyproject.toml|../MotionUtilities/Qtm2Osc|pyproject.toml"
+    "aitoolbox_macos_pyproject.toml|../..|pyproject.toml"
+    "mediapipe_macos_pyproject.toml|../../MotionAnalysis/MotionTracking/Mediapipe|pyproject.toml"
+    "yolo_macos_pyproject.toml|../../MotionAnalysis/MotionTracking/Yolo|pyproject.toml"
+    "leap_pyproject.toml|../../MotionAnalysis/MotionTracking/LeapMotion|pyproject.toml"
+    "qtm_pyproject.toml|../../MotionUtilities/Qtm2Osc|pyproject.toml"
 )
 
 for entry in "${FILES[@]}"; do

@@ -27,4 +27,4 @@ required-environments = [
 ]
 
 [tool.uv.sources]
-fbx = { path = "../../../../Installers/fbx-2020.3.11-cp312-cp312-macosx_11_0_arm64.whl" }
+fbx = { path = "../../../AIToolbox/Installers/fbx-2020.3.11-cp312-cp312-macosx_11_0_arm64.whl" }

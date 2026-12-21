@@ -25,11 +25,11 @@ echo Running from: %SCRIPT_DIR%
 echo.
 
 REM --- Each entry: source_file^|target_folder^|target_filename ---
-set "FILES[0]=premiere_windows_cpu_pyproject.toml|..|pyproject.toml"
-set "FILES[1]=mediapipe_windows_pyproject.toml|../MotionAnalysis/MotionTracking/Mediapipe|pyproject.toml"
-set "FILES[2]=yolo_windows_cpu_pyproject.toml|../MotionAnalysis/MotionTracking/Yolo|pyproject.toml"
-set "FILES[3]=leap_pyproject.toml|../MotionAnalysis/MotionTracking/LeapMotion|pyproject.toml"
-set "FILES[4]=qtm_pyproject.toml|../MotionUtilities/Qtm2Osc|pyproject.toml"
+set "FILES[0]=aitoolbox_windows_cpu_pyproject.toml|../..|pyproject.toml"
+set "FILES[1]=mediapipe_windows_pyproject.toml|../../MotionAnalysis/MotionTracking/Mediapipe|pyproject.toml"
+set "FILES[2]=yolo_windows_cpu_pyproject.toml|../../MotionAnalysis/MotionTracking/Yolo|pyproject.toml"
+set "FILES[3]=leap_pyproject.toml|../../MotionAnalysis/MotionTracking/LeapMotion|pyproject.toml"
+set "FILES[4]=qtm_pyproject.toml|../../MotionUtilities/Qtm2Osc|pyproject.toml"
 
 for /L %%i in (0,1,4) do (
     for /f "tokens=1,2,3 delims=|" %%a in ("!FILES[%%i]!") do (

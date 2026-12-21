@@ -53,4 +53,4 @@ explicit = true
 torch = { index = "pytorch-cpu" }
 torchvision = { index = "pytorch-cpu" }
 
-fbx = { path = "../../../../Installers/fbx-2020.3.11-cp312-none-win_amd64.whl" }
+fbx = { path = "../../../AIToolbox/Installers/fbx-2020.3.11-cp312-none-win_amd64.whl" }
