@@ -20,7 +20,7 @@ This Github repository serves as main hub and entry point into the individual to
 
 In the near future, it will also provide information about performance works that have been created with the aid of the AI-toolbox. 
 
-The AI-Toolbox is being developed within the context of the [Premiere project](https://premiere-project.eu/). Premiere is an EU-funded project that seeks to modernize the performing arts focusing on dance and theater by using advanced digital technologies to support the whole lifecycle of performances: from their production and curation by both amateurs and professionals, to their delivery and understanding from the audience, as well as their analysis and interpretation by art scholars. 
+The AI-Toolbox has originally being developed within the context of the [Premiere project](https://premiere-project.eu/). Development of the AI-Toolbox is still ongoing with internal funding of the Zurich University of the Arts. 
 
 | <img src="docs_media/logo_gradient.jpg" alt="logo_gradient" style="zoom:10%;" /> | <img src="docs_media/EU_Emblem.jpg" alt="EU_Emblem" style="zoom:10%;" /> |
 | -----------------------------------------------------------: | :----------------------------------------------------------- |
