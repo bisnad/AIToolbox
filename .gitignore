@@ -13,5 +13,8 @@ __pycache__/
 # Spyder project folders (any folder)
 .spyproject/
 
+# Visual Studio project folders (any folder)
+.vs/
+
 # Virtual environments (any folder)
 .venv/
